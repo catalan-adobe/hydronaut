@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+# (per-app lockfiles are tracked in their own directories)
+
+# Build outputs
+dist/
+**/.parcel-cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+
